@@ -1,4 +1,4 @@
-## crossword_puzzle
+## typing_test_sdd
 ### Main
 - [**Home**](https://github.com/GauravS2507/typing_test_sdd/wiki)
 - [**FAQ**](https://github.com/GauravS2507/typing_test_sdd/wiki/FAQ)
