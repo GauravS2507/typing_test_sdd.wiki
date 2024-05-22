@@ -8,6 +8,8 @@
 - Typing_test_sdd is a program aimed at helping individuals type faster. It calculated the user's WPM (Words Per Minute), by counting the amount of words the user types correctly in a set amount of time (10s, 30s, 60s). 
 - Typing_test_sdd uses [CustomTkinter](https://github.com/TomSchimansky/CustomTkinter) to create the main GUI. 
 
+# Accessibility Features
+
 # Acknowledgements
 - Codemy.com --> Provided assistance in using Customtkinter and especially with scaling. https://www.youtube.com/c/Codemycom
 - W3 Schools (JSON FILES, but also other things) https://www.w3schools.com/python/python_json.asp
