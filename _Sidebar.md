@@ -1,4 +1,4 @@
-## typing_test_sdd
+## typing_test_sdd - Gaurav Surve
 ### Main
 - [**Home**](https://github.com/GauravS2507/typing_test_sdd/wiki)
 - [**FAQ**](https://github.com/GauravS2507/typing_test_sdd/wiki/FAQ)
