@@ -7,7 +7,7 @@
 ---
 
 ### Setup and Usage
-- [**Installation**]()
+- [**Installation**](https://github.com/GauravS2507/typing_test_sdd/wiki/Installation)
 - [**Usage guide**]()
 ---
 
