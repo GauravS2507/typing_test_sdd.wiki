@@ -9,6 +9,23 @@
 - Typing_test_sdd uses [CustomTkinter](https://github.com/TomSchimansky/CustomTkinter) to create the main GUI. 
 
 # Accessibility Features
+Modes: The typing_test_sdd has three different mode options that the user can set to:
+- Dark
+- Light
+- System (Configures the mode to what is set on the user's computer)
+
+Scale: The typing_test_sdd has three different scale options that the user can set it to:
+- 0.75 (Small)
+- 1.0 (Normal)
+- 1.25 (Large)
+
+Key Binds: Users can use key binds to operate the typing_test_sdd program:
+- Begin: Shift + Enter
+- End Program: Shift + Escape
+- Go Back: Escape
+- Restart: Enter
+
+
 
 # Acknowledgements
 - Codemy.com --> Provided assistance in using Customtkinter and especially with scaling. https://www.youtube.com/c/Codemycom
