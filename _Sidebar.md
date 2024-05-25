@@ -12,5 +12,5 @@
 ---
 
 ### Support
-- [**Troubleshooting**](https://github.com/GauravS2507/typing_test_sdd/wiki/_new)
+- [**Troubleshooting**](https://github.com/GauravS2507/typing_test_sdd/wiki/Troubleshooting)
 <br>
