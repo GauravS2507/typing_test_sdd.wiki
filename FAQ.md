@@ -1,4 +1,5 @@
-# QUESTIONS
+# **_Some frequently asked questions regarding the Typing_test_sdd program:_**
+
 1. **Is this program free to use.**
 - Yes this program is free to use. This program is an Open Source Code, you can use the source code as you like but please leave a reference or shoutout. 
 
