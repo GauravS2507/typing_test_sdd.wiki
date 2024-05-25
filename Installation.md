@@ -1,1 +1,12 @@
-tobedone
+# HOW TO DOWNLOAD Typing_test_sdd
+>  [!IMPORTANT]
+> Before downloading this program, it is important to ensure that you have `python` and `pip` downloaded.
+- > To Download `python` click [here](https://www.python.org/downloads/)
+- > To Download `pip` click [here](https://pip.pypa.io/en/stable/installation/)
+
+## PYPI PACKAGE
+1. Go into your terminal and enter `pip install typing-test-sdd`
+2. Once it has been successfully downloaded enter `typing-ctk`, it should run.
+
+## DOWNLOAD 
+Click [here](https://github.com/GauravS2507/typing_test_sdd/releases/tag/v1.0.4) to download the newest version of the source code from the repositroy.
