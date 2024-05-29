@@ -1,8 +1,9 @@
 # HOW TO DOWNLOAD Typing_test_sdd
 >  [!IMPORTANT]
-> Before downloading this program, it is important to ensure that you have `python` and `pip` downloaded.
+> Before downloading this program, it is important to ensure that you have `python`, `pip`, `customtkinter`, and `pillow`
 - > To Download `python` click [here](https://www.python.org/downloads/)
 - > To Download `pip` click [here](https://pip.pypa.io/en/stable/installation/)
+- > To Download the dependencies run `pip install customtkinter pillow`
 
 ## PYPI PACKAGE
 1. Go into your terminal and enter `pip install typing-test-sdd`
