@@ -10,4 +10,4 @@
 2. Once it has been successfully downloaded enter `typing-ctk`, it should run.
 
 ## DOWNLOAD 
-Click [here](https://github.com/GauravS2507/typing_test_sdd/releases/tag/v1.0.5) to download the newest version of the source code from the repositroy.
+Click [here](https://github.com/GauravS2507/typing_test_sdd/releases/tag/v1.0.9) to download the newest version of the source code from the repositroy.
