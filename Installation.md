@@ -6,7 +6,7 @@
 > To Download the dependencies run `pip install customtkinter pillow`
 
 ## PYPI PACKAGE
-1. Go into your terminal and enter `pip install typing-test-sdd`
+1. Go into your terminal and enter `pip install typing-test-sdd==1.1.0`
 2. Once it has been successfully downloaded enter `typing-ctk`, it should run.
 
 ## DOWNLOAD 
